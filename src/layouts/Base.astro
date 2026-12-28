@@ -1,0 +1,29 @@
+---
+const { title, description } = Astro.props;
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content={description}>
+<link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)}>
+<link rel="icon" href="/assets/icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="wrap">
+<a href="/"><img src="/assets/logo-dark.png" alt="Kairos Education: Right time is now!"></a>
+<nav><a href="/tools/">Tools</a><a href="/#lessons">Lessons</a><a href="/blog/">Blog</a><a href="/about/">About</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<slot />
+</main>
+<footer id="contact"><div class="wrap">
+<img src="/assets/logo-white.png" alt="Kairos Education">
+<p>Questions or ideas? Write to <a href="mailto:hello@thekairoseducation.com">hello@thekairoseducation.com</a></p>
+<p><a href="https://www.linkedin.com/in/faiq-azam-932249219">LinkedIn</a> · <a href="/impressum/">Impressum</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></p>
+</div></footer>
+</body>
+</html>

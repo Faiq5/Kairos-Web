@@ -1,0 +1,6 @@
+{
+  // "name" must be the same as your homepage project's name in Cloudflare
+  "name": "kairos-education",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist" }
+}

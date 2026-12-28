@@ -1,0 +1,47 @@
+---
+import Base from '../layouts/Base.astro';
+import AwaazCard from '../components/AwaazCard.astro';
+import About from '../components/About.astro';
+---
+<Base title="Kairos Education" description="Educational tools for learners anywhere. Play a five-question challenge, explore learning tools and watch lessons.">
+<div class="hero"><i class="tri"></i><i class="tri"></i><i class="tri"></i>
+<div class="wrap">
+<div>
+<p class="kicker">Right time is now!</p>
+<h1>Start learning <span class="now">now.<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14 C 90 3, 200 3, 296 11"/></svg></span></h1>
+<p class="lead">Thoughtfully built educational tools for learners anywhere in the world.</p>
+<a class="btn" href="#tools">Explore the tools</a>
+</div>
+<div class="quiz" aria-live="polite">
+<div class="meta"><span id="subject">Quick challenge</span><span id="count"></span></div>
+<div class="track"><i id="bar"></i></div>
+<h3 id="question">Five quick questions from five subjects</h3>
+<div class="opts" id="opts"></div>
+<p id="why"></p>
+<button class="btn" id="next" type="button" hidden>Next question</button>
+<noscript><p>Turn on JavaScript to play the challenge.</p></noscript>
+</div>
+</div></div>
+<section class="block" id="tools"><div class="wrap">
+<h2>Learn by doing</h2>
+<AwaazCard />
+<p style="margin-top:24px"><a href="/tools/">See all tools</a></p></div></section>
+<section class="block alt"><div class="wrap">
+<h2>What we stand for</h2>
+<div class="three">
+<div><h3>Quality</h3><p>Every tool starts from how people actually learn, and explains the answer instead of only marking it.</p></div>
+<div><h3>Access</h3><p>Built to work on your phone, with light pages that do not waste your data.</p></div>
+<div><h3>Openness</h3><p>Free to start, wherever in the world you are.</p></div>
+</div></div></section>
+<section class="block" id="lessons"><div class="wrap">
+<h2>Lessons</h2>
+<span class="tag">English exams</span>
+<h3>IELTS Listening: sentence completion</h3>
+<p>How to spot keywords and predict the missing answer.</p>
+<a class="btn" href="https://www.youtube.com/watch?v=zLf_-TT4uhA">Watch on YouTube</a>
+</div></section>
+<section class="block alt" id="about"><About />
+</section>
+
+<script is:inline src="/app.js"></script>
+</Base>

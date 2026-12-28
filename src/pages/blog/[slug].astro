@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+export async function getStaticPaths() {
+  const posts = await getCollection('blog', ({ data }) => !data.draft);
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+const { post } = Astro.props;
+const { Content } = await render(post);
+---
+<Base title={`${post.data.title} | Kairos Education`} description={post.data.description}>
+<article class="wrap legal">
+<h1>{post.data.title}</h1>
+<p class="date">{post.data.date.toLocaleDateString('en-GB', { dateStyle: 'long' })}</p>
+<Content />
+</article>
+</Base>
