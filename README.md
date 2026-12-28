@@ -13,3 +13,4 @@ Then open the address it prints.
 - Images, styles, quiz: `public/`
 
 Cloudflare build command: `npm run build`. Deploy command: `npx wrangler deploy`.
+check 1
