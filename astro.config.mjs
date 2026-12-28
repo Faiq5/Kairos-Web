@@ -1,3 +1,4 @@
 import { defineConfig } from 'astro/config';
+import sitemap from '@astrojs/sitemap';
 
-export default defineConfig({ site: 'https://thekairoseducation.com', devToolbar: { enabled: false } });
+export default defineConfig({ site: 'https://thekairoseducation.com', devToolbar: { enabled: false }, integrations: [sitemap()] });
