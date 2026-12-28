@@ -2,5 +2,7 @@
   // "name" must be the same as your homepage project's name in Cloudflare
   "name": "polished-flower-7162",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./dist" }
+  "assets": { "directory": "./dist" },
+  // needed for preview builds of branches; empty means same as the live site
+  "previews": {}
 }
