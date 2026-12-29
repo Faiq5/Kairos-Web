@@ -49,6 +49,29 @@ section.block{padding:76px 0}
 .pair{background:var(--deep);color:var(--white);display:flex;align-items:center;justify-content:center;gap:28px;font:700 clamp(2.2rem,5vw,3.6rem) var(--head);min-height:240px}
 .pair span{animation:turn 3.2s ease-in-out infinite}.pair span:last-child{animation-delay:-1.6s}
 @keyframes turn{0%,100%{color:#fff;transform:scale(1)}30%{color:var(--amber);transform:scale(1.12)}}
+/* Duck Express card: the train and the jumping s */
+@font-face{font-family:"Patrick Hand";src:url(assets/patrick-hand-latin-400-normal.woff2) format("woff2");font-display:swap}
+.ride{background:var(--deep);display:flex;align-items:center;justify-content:center;min-height:240px;padding:16px}
+.feature>.ride{padding:16px}
+.ride svg{width:100%;max-width:470px;height:auto;font-family:"Patrick Hand",cursive}
+.dx-two,.dx-boy{opacity:0}
+.dx-s{transform-box:fill-box;transform-origin:center}
+.dx-s{animation:dx-s 7s ease-in-out infinite}
+.dx-boy{animation:dx-boy 7s ease-in-out infinite}
+.dx-empty{animation:dx-empty 7s linear infinite}
+.dx-one{animation:dx-one 7s linear infinite}
+.dx-two{animation:dx-two 7s linear infinite}
+.dx-track{animation:dx-track .9s linear infinite}
+.dx-loco{animation:dx-bob .45s ease-in-out infinite alternate}
+.dx-puff{animation:dx-puff 1.4s ease-out infinite}.dx-puff.late{animation-delay:.6s}
+@keyframes dx-s{0%,30%{transform:translate(0,0) rotate(0deg) scale(1)}37%{transform:translate(-45px,-50px) rotate(-180deg) scale(1.6)}44%,80%{transform:translate(-91px,0) rotate(-360deg) scale(1)}86%{transform:translate(-45px,-50px) rotate(-180deg) scale(1.6)}92%,100%{transform:translate(0,0) rotate(0deg) scale(1)}}
+@keyframes dx-boy{0%,20%{opacity:0;transform:translateY(-40px)}30%,82%{opacity:1;transform:translateY(0)}90%,100%{opacity:0;transform:translateY(-40px)}}
+@keyframes dx-empty{0%,24%{opacity:1}28%,88%{opacity:0}92%,100%{opacity:1}}
+@keyframes dx-one{0%,34%{opacity:1}36%,86%{opacity:0}88%,100%{opacity:1}}
+@keyframes dx-two{0%,34%{opacity:0}36%,86%{opacity:1}88%,100%{opacity:0}}
+@keyframes dx-track{to{stroke-dashoffset:44}}
+@keyframes dx-bob{to{transform:translateY(-2px)}}
+@keyframes dx-puff{from{opacity:1}to{opacity:0;transform:translate(-8px,-18px)}}
 .tag{display:inline-block;border:1px solid var(--teal);color:var(--teal);border-radius:20px;padding:2px 12px;font-weight:700;font-size:.85rem;margin-bottom:14px}
 .three{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
 .three div{border-top:5px solid var(--teal);padding-top:18px}
